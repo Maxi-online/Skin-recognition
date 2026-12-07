@@ -16,7 +16,7 @@ dash==3.3.0
 dash-bootstrap-components==2.0.4
 easydict==1.13
 fastapi==0.127.0
-filelock==3.20.1
+filelock==4.3.0
 Flask==3.1.2
 flatbuffers==25.12.19
 fonttools==4.61.1
