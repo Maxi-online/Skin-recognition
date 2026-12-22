@@ -15,5 +15,5 @@ dash==3.3.0
 dash-bootstrap-components==2.0.4
 onnxruntime-gpu==1.23.2
 insightface==0.7.3
-torch==2.9.1+cu128
+torch==2.13.0
 torchvision==0.24.1+cu128
