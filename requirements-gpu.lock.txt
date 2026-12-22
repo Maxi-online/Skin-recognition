@@ -75,7 +75,7 @@ safetensors==0.7.0
 scikit-image==0.26.0
 scikit-learn==1.8.0
 scipy==1.16.3
-setuptools==78.1.0
+setuptools==84.1.0
 simsimd==6.5.16
 starlette==0.50.0
 stringzilla==5.3.2
