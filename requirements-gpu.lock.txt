@@ -59,7 +59,7 @@ pillow==13.0.0
 plotly==7.1.0
 pluggy==1.7.0
 prettytable==3.18.0
-protobuf==7.36.2
+protobuf==6.33.5
 pydantic==2.12.5
 pydantic_core==2.41.5
 Pygments==2.21.0
