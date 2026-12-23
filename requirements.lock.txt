@@ -67,7 +67,7 @@ python-dotenv==1.2.1
 python-multipart==0.0.21
 PyYAML==6.0.3
 regex==2025.11.3
-requests==2.32.5
+requests==2.33.0
 retrying==1.4.2
 safetensors==0.7.0
 scikit-image==0.26.0
